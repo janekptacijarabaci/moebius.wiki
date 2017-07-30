@@ -26,3 +26,5 @@
 * https://github.com/MoonchildProductions/Pale-Moon/pull/1160
 * https://github.com/MoonchildProductions/Pale-Moon/pull/1182
 * https://github.com/MoonchildProductions/Pale-Moon/pull/1198
+* https://github.com/janekptacijarabaci/Pale-Moon/commits/_testBranch_gitlab_editor_2
+* (https://bugzilla.mozilla.org/show_bug.cgi?id=1317322)
