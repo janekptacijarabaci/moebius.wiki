@@ -1,3 +1,4 @@
+* https://github.com/MoonchildProductions/Pale-Moon/pull/335
 * https://github.com/MoonchildProductions/Pale-Moon/issues/544
 * https://github.com/MoonchildProductions/Pale-Moon/pull/583
 * https://github.com/MoonchildProductions/Pale-Moon/pull/588
@@ -9,6 +10,7 @@
 * https://github.com/MoonchildProductions/Pale-Moon/pull/736
 * https://github.com/MoonchildProductions/Pale-Moon/pull/768
 * https://github.com/MoonchildProductions/Pale-Moon/commit/61ce72d7ad1702a784960680e1f4bff16db53a04
+* https://github.com/MoonchildProductions/Pale-Moon/pull/873
 * https://github.com/MoonchildProductions/Pale-Moon/pull/878
 * https://github.com/MoonchildProductions/Pale-Moon/pull/903
 * https://github.com/MoonchildProductions/Pale-Moon/pull/914
@@ -22,4 +24,5 @@
 * https://github.com/MoonchildProductions/Pale-Moon/issues/1118
 * https://github.com/MoonchildProductions/Pale-Moon/pull/1139
 * https://github.com/MoonchildProductions/Pale-Moon/pull/1160
+* https://github.com/MoonchildProductions/Pale-Moon/pull/1182
 * https://github.com/MoonchildProductions/Pale-Moon/pull/1198
