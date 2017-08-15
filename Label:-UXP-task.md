@@ -17,11 +17,14 @@
 * https://github.com/MoonchildProductions/Pale-Moon/pull/975
 * https://github.com/MoonchildProductions/Pale-Moon/pull/999
 * https://github.com/MoonchildProductions/Pale-Moon/pull/1019
+* https://github.com/MoonchildProductions/Pale-Moon/issues/1020
+* https://github.com/MoonchildProductions/Pale-Moon/issues/1046
 * https://github.com/MoonchildProductions/Pale-Moon/issues/1057
 * https://github.com/MoonchildProductions/Pale-Moon/pull/1093
 * https://github.com/MoonchildProductions/Pale-Moon/pull/1114
 * https://github.com/MoonchildProductions/Pale-Moon/pull/1115
 * https://github.com/MoonchildProductions/Pale-Moon/issues/1118
+* https://github.com/MoonchildProductions/Pale-Moon/issues/1137
 * https://github.com/MoonchildProductions/Pale-Moon/pull/1139
 * https://github.com/MoonchildProductions/Pale-Moon/pull/1160
 * https://github.com/MoonchildProductions/Pale-Moon/pull/1182
@@ -30,3 +33,4 @@
 * (https://bugzilla.mozilla.org/show_bug.cgi?id=1317322)
 * https://github.com/MoonchildProductions/Pale-Moon/pull/1274
 * https://github.com/MoonchildProductions/Pale-Moon/pull/1275
+* https://github.com/MoonchildProductions/Pale-Moon/commit/25752a3bc20c3b436d8c2fb85082b27540c3833f
