@@ -17,7 +17,7 @@
 * ~~https://github.com/MoonchildProductions/Pale-Moon/pull/914~~
 * https://github.com/MoonchildProductions/Pale-Moon/pull/975
 * ~~https://github.com/MoonchildProductions/Pale-Moon/pull/999~~
-* https://github.com/MoonchildProductions/Pale-Moon/pull/1019
+* ~~https://github.com/MoonchildProductions/Pale-Moon/pull/1019~~
 * ~~(https://bugzilla.mozilla.org/show_bug.cgi?id=1258985, https://bugzilla.mozilla.org/show_bug.cgi?id=1278368)~~
 * ~~https://github.com/MoonchildProductions/Pale-Moon/issues/1020~~
 * ~~https://github.com/MoonchildProductions/Pale-Moon/issues/1046~~
