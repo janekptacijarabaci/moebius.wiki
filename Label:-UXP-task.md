@@ -10,7 +10,7 @@
 
 * ~~https://github.com/MoonchildProductions/Pale-Moon/issues/544~~
 * ~~https://github.com/MoonchildProductions/Pale-Moon/pull/645~~
-* ~~(https://hg.mozilla.org/mozilla-central/rev/1f40e55de92a#l14.262)~~
+  * ~~https://hg.mozilla.org/mozilla-central/rev/1f40e55de92a#l14.262~~
 * ~~https://github.com/MoonchildProductions/Pale-Moon/pull/671~~
 * ~~https://github.com/MoonchildProductions/Pale-Moon/pull/735~~
 * ~~https://github.com/MoonchildProductions/Pale-Moon/pull/768~~
@@ -20,7 +20,7 @@
 * ~~https://github.com/MoonchildProductions/Pale-Moon/pull/914~~
 * ~~https://github.com/MoonchildProductions/Pale-Moon/pull/999~~
 * ~~https://github.com/MoonchildProductions/Pale-Moon/pull/1019~~
-* ~~(https://bugzilla.mozilla.org/show_bug.cgi?id=1258985, https://bugzilla.mozilla.org/show_bug.cgi?id=1278368)~~
+  * ~~https://bugzilla.mozilla.org/show_bug.cgi?id=1258985, https://bugzilla.mozilla.org/show_bug.cgi?id=1278368~~
 * ~~https://github.com/MoonchildProductions/Pale-Moon/issues/1020~~
 * ~~https://github.com/MoonchildProductions/Pale-Moon/issues/1046~~
 * https://github.com/MoonchildProductions/Pale-Moon/pull/1049
@@ -35,11 +35,11 @@
 * ~~https://github.com/MoonchildProductions/Pale-Moon/pull/1139~~
 * ~~https://github.com/MoonchildProductions/Pale-Moon/pull/1160~~
 * https://github.com/MoonchildProductions/Pale-Moon/pull/1164
-* (https://github.com/MoonchildProductions/moebius/commit/f4ea3af0c881dd9242d1c21dd2e83b9c8b0b6b0e)
+  * https://github.com/MoonchildProductions/moebius/commit/f4ea3af0c881dd9242d1c21dd2e83b9c8b0b6b0e
 * ~~https://github.com/MoonchildProductions/Pale-Moon/pull/1182~~
 * ~~https://github.com/MoonchildProductions/Pale-Moon/pull/1198~~
 * ~~https://github.com/janekptacijarabaci/Pale-Moon/commits/_testBranch_gitlab_editor_2~~
-* ~~(https://bugzilla.mozilla.org/show_bug.cgi?id=1317322)~~
+  * ~~https://bugzilla.mozilla.org/show_bug.cgi?id=1317322~~
 * ~~https://github.com/MoonchildProductions/Pale-Moon/pull/1275~~
 * https://github.com/MoonchildProductions/Pale-Moon/pull/1286
 * https://github.com/MoonchildProductions/Pale-Moon/pull/1294
